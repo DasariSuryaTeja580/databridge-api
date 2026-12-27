@@ -17,7 +17,7 @@ public class CreateDataSourceRequest {
     private String name;
 
     @NotBlank(message = "Source code is required")
-    @Size(max=100,message = "Source code cannot exceed 50 characters")
+    @Size(max=50,message = "Source code cannot exceed 50 characters")
     private String sourceCode;
 
     @NotNull(message = "Source type is required")
