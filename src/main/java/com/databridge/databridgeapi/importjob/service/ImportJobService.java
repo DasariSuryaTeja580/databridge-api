@@ -103,6 +103,7 @@ public class ImportJobService {
         job.updateChanges(request.getName(),
                 request.getDescription(),
                 request.getActive());
+        importJobRepository.flush();
         return mapToResponse(job);
     }
 }
